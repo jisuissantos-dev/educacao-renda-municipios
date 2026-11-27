@@ -1,0 +1,77 @@
+CENSO ESCOLAR 2023 - EXPLORAÇÃO DOS DADOS
+Cada linha do arquivo é uma escola.
+
+1. COLUNAS E TIPOS
+                               tipo
+CO_ENTIDADE                   int64
+NO_ENTIDADE                     str
+CO_MUNICIPIO                  int64
+NO_MUNICIPIO                    str
+SG_UF                           str
+NO_REGIAO                       str
+TP_DEPENDENCIA                int64
+TP_SITUACAO_FUNCIONAMENTO     int64
+TP_LOCALIZACAO                int64
+IN_BIBLIOTECA               float64
+IN_INTERNET                 float64
+IN_BANDA_LARGA              float64
+IN_LABORATORIO_INFORMATICA  float64
+IN_LABORATORIO_CIENCIAS     float64
+QT_MAT_BAS                  float64
+Total de escolas: 217625
+
+2. NULOS E REPETIDOS
+Colunas com nulos (quantidade):
+                            nulos
+IN_BIBLIOTECA               37395
+IN_INTERNET                 37395
+IN_BANDA_LARGA              53770
+IN_LABORATORIO_INFORMATICA  37395
+IN_LABORATORIO_CIENCIAS     37395
+QT_MAT_BAS                  39149
+Escolas repetidas (mesmo código): 0
+
+3. VALORES ESTRANHOS
+Rede (1 federal, 2 estadual, 3 municipal, 4 privada):
+                escolas
+TP_DEPENDENCIA         
+1                   725
+2                 33546
+3                130709
+4                 52645
+Situação (1 em atividade, 2 paralisada, 3 extinta):
+                           escolas
+TP_SITUACAO_FUNCIONAMENTO         
+1                           180230
+2                            32083
+3                             5312
+Localização (1 urbana, 2 rural):
+                escolas
+TP_LOCALIZACAO         
+1                144162
+2                 73463
+Códigos fora da legenda: 0
+Nulos de biblioteca em escolas em atividade: 0
+(nulo = escola paralisada ou extinta, que não responde o censo)
+
+4. CÓDIGO DO MUNICÍPIO
+Escolas com código de 7 dígitos: 217625 de 217625
+Municípios diferentes: 5570
+
+5. RECORTE: ESCOLAS PÚBLICAS EM ATIVIDADE
+Escolas no recorte: 137914 de 217625
+Nulos que sobram no recorte:
+                nulos
+IN_BANDA_LARGA  15792
+QT_MAT_BAS        993
+(banda larga vazia = escola sem internet; matrículas vazias = confirmar no dicionário do INEP)
+Arquivo salvo: censo_escolar_2023_publicas.csv
+
+6. INFRAESTRUTURA POR REGIÃO (% de escolas que têm)
+              escolas  IN_BIBLIOTECA  IN_INTERNET  IN_BANDA_LARGA  IN_LABORATORIO_INFORMATICA  IN_LABORATORIO_CIENCIAS
+NO_REGIAO                                                                                                             
+Centro-Oeste     7859           46.2         98.3            86.2                        40.3                     12.0
+Nordeste        49429           24.3         87.0            70.2                        17.6                      6.5
+Norte           20361           19.5         63.4            48.6                        15.5                      5.2
+Sudeste         40436           31.9         96.1            90.0                        43.0                     11.7
+Sul             19829           55.1         98.8            79.9                        42.8                     19.6
