@@ -74,6 +74,7 @@ Links públicos das conversas:
 - Pessoa 2 (Gabriel): https://claude.ai/share/4d22b9eb-d65e-4051-b71e-a570c3ea2d7e e https://claude.ai/share/849dd1f8-9da4-4213-ba8e-b8cf5ae26ddc
 - Pessoa 3 (Felipe): https://gemini.google.com/share/50c034864713?social_preview=true&skid=dba2e784-3362-4839-ab71-3e77498e2eec
 - Pessoa 4 (Mayke): https://claude.ai/share/a88c159c-d46c-4053-a9cb-1d2ad63ea564
+- Pessoa 5 (Maria): https://claude.ai/share/1b4d60b9-bccc-48bc-91e5-ef54214e84e5 / https://claude.ai/share/5ef7d8df-b68e-4107-86a0-495b78fdca2d / https://claude.ai/share/a2a74d62-90d5-4a99-9aa2-92fbe76c5f4c
 
 ## 7. Estrutura do repositório
 
