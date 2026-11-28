@@ -81,10 +81,10 @@ Links públicos das conversas:
 ```
 README.md
 dicionario_de_dados.md
-codigos/            códigos de exploração e análise (pessoas 1 a 4)
+codigos/            códigos de exploração e análise (pessoas 1 a 4) e consultas SQL da apresentação
 dados/
   originais/        dados baixados do INEP e do IBGE (o Censo Escolar está compactado em .zip)
-  organizados/      dados limpos e cruzados, gerados pelos códigos
+  organizados/      dados limpos e cruzados, gerados pelos códigos, e o banco banco_educacao_renda.db
 slide/              slide da apresentação em PDF
 ```
 
@@ -97,3 +97,4 @@ Os códigos usam Python e a biblioteca pandas. Rode a partir da raiz do reposit�
 - `codigos/explorar_ideb_2023.py`: exploração do IDEB 2023 (pessoa 1).
 - `codigos/explorar_censo_escolar.py`: exploração do Censo Escolar 2023 (pessoa 2).
 - `codigos/analise_resp4.py`: conferência dos códigos de município e cruzamento do IDEB com o Censo (pessoa 4).
+- `codigos/consultas_apresentacao_final.sql`: consultas SQL da apresentação, que respondem às perguntas do projeto. Abra o banco `dados/organizados/banco_educacao_renda.db` no Letos, selecione o texto de uma consulta (do SELECT ou WITH até o ponto e vírgula) e aperte F9. Todas usam o IDEB 2023 da rede pública.
